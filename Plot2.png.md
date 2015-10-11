@@ -1,0 +1,1 @@
+![plot2.png](https://github.com/TomLous/coursera-exploratory-data-analysis-course-project-1/blob/master/plot2.png)
